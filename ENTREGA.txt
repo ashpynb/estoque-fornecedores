@@ -1,0 +1,11 @@
+ALUNO: Ash Machado Costa
+PROJETO: Sistema de Controle de Estoque e Fornecedores
+
+URL DA APLICAÇÃO PUBLICADA:
+https://...
+
+REPOSITÓRIO GITHUB:
+https://github.com/...
+
+VÍDEO NO YOUTUBE — NÃO LISTADO:
+https://youtu.be/...
