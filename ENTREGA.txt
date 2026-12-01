@@ -2,10 +2,10 @@ ALUNO: Ash Machado Costa
 PROJETO: Sistema de Controle de Estoque e Fornecedores
 
 URL DA APLICAÇÃO PUBLICADA:
-https://...
+https://estoque-fornecedores.vercel.app/
 
 REPOSITÓRIO GITHUB:
 https://github.com/ashpynb/estoque-fornecedores
 
 VÍDEO NO YOUTUBE — NÃO LISTADO:
-https://youtu.be/...
+https://youtu.be/bLp9HZ7YCns
